@@ -1,0 +1,6 @@
+streamlit
+pandas
+groq
+thefuzz
+plotly
+faker
